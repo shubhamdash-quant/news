@@ -1,0 +1,17 @@
+from calibre.web.feeds.news import BasicNewsRecipe
+
+class MintCustom(BasicNewsRecipe):
+    title = 'Mint Daily'
+    oldest_article = 1
+    max_articles_per_feed = 10
+    auto_cleanup = True
+    no_stylesheets = True
+
+    feeds = [
+        ('Markets', 'https://www.livemint.com/rss/markets'),
+        ('Companies', 'https://www.livemint.com/rss/companies'),
+        ('Money', 'https://www.livemint.com/rss/money'),
+        ('Industry', 'https://www.livemint.com/rss/industry'),
+        ('Opinion', 'https://www.livemint.com/rss/opinion'),
+        ('Technology', 'https://www.livemint.com/rss/technology'),
+    ]
